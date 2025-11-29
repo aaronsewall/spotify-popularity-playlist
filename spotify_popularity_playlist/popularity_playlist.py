@@ -12,7 +12,7 @@ from itertools import chain
 from pprint import pprint
 from typing import Generator, List, TypeVar
 
-from fuzzywuzzy import fuzz, process  # type: ignore[import]
+from rapidfuzz import fuzz, process  # type: ignore[import]
 from spotipy import Spotify  # type: ignore[import]
 from spotipy.oauth2 import SpotifyClientCredentials  # type: ignore[import]
 from spotipy.oauth2 import SpotifyOAuth
